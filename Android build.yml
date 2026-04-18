@@ -1,0 +1,16 @@
+name: Android Build
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build APK
+        uses: love-actions/love-actions-android@v2
+        with:
+          app-name: "AfterCutGame"
+          bundle-id: "com.aftercut.game"
+          
